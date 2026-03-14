@@ -1,0 +1,13 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+storage/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+venv/
+.venv/
+mongo_data/
